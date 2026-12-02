@@ -1,0 +1,51 @@
+{
+  "model": "C:/Users/River/Desktop/27-11-26/best1.pt",
+  "source": "Cámara",
+  "camera": 0,
+  "file": "",
+  "conf": 0.25,
+  "iou": 0.45,
+  "imgsz": 320,
+  "device": "0",
+  "thickness": 2,
+  "labels": true,
+  "confidence": true,
+  "center": true,
+  "angle": true,
+  "mirror": false,
+  "rotation": 0,
+  "classes": [
+    0,
+    1,
+    2
+  ],
+  "roi_enabled": true,
+  "roi_points": [
+    [
+      0.15221238938053097,
+      0.36792452830188677
+    ],
+    [
+      1,
+      0.36792452830188677
+    ],
+    [
+      1,
+      0.7075471698113207
+    ],
+    [
+      0.15221238938053097,
+      0.7075471698113207
+    ]
+  ],
+  "roi_crop": true,
+  "roi_show": true,
+  "roi_center": true,
+  "roi_overlap": 80,
+  "size_filter": false,
+  "min_length": 10,
+  "max_length": 180,
+  "process_zoom": 2.3,
+  "view_zoom": 1.0,
+  "view_roi": false
+}
